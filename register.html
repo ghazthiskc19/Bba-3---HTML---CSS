@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login Website">
+    <meta name="author" content="Muhammad Ghazy Humaidi">
+    <title>Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts (optional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="main-content">
+        <section class="login-section">
+            <div class="login-container">
+                <div class="login-header">
+                    <h1 class="login-header-h1">Get Started Now</h1>
+                </div>
+
+
+                <div class="login-form">
+                    <form action="/login" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name" autocomplete="off">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email" autocomplete="off" >
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required placeholder="Enter your password">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="remember-container">
+                                <input type="checkbox" name="remember" id="remember"> 
+                                <span class="checkmark">I agree to the <a href="/terms" target="_blank">terms</a> & <a href="/policy" target="_blank">policy</a></span>
+                            </label>
+                        </div>
+                        <button type="submit" class="button-login">Signup</button>
+                    </form>
+                </div>
+
+                <div class="separator">
+                    <div class="line-before line"></div>
+                    <div class="separator-text">Or</div>
+                    <div class="line-after line"></div>
+                </div>
+
+
+                <div class="sign-in-button">
+                    <button class="google-btn icon-btn">
+                        <img src="assets/google-color.svg" alt="Google logo" class="logo-icon google-icon">
+                        Sign in with Google
+                    </button>
+                    <button class="apple-btn icon-btn">
+                        <img src="assets/apple-logo.svg" alt="Apple logo" class="logo-icon apple-icon">
+                        Sign in with Apple
+                    </button>
+                </div>
+
+                <div class="signup-link">
+                    <p>Already have an account? <a href="./login.html">Sign in</a></p>
+                </div>
+            </div>
+        </section>
+        <section class="image-section">
+            <div class="image-container">
+                <img src="assets/image-register.svg" alt="Descriptive Alt Text" class="responsive-image">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
